@@ -153,7 +153,7 @@ posthog==3.7.5
 prompt_toolkit==3.0.48
 propcache==0.2.1
 proto-plus==1.25.0
-protobuf==5.29.3
+protobuf==5.29.6
 ptyprocess==0.7.0
 pure_eval==0.2.3
 pyarrow==18.1.0
